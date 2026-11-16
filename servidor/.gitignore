@@ -1,0 +1,21 @@
+# Entorno virtual de Python
+.venv/
+venv/
+env/
+
+# Base de datos local (NO se sube: puede tener datos y pesa)
+db.sqlite3
+*.sqlite3
+
+# Variables de entorno con datos sensibles (NO se suben)
+.env
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Carpetas de editores
+.idea/
+.vscode/
+*.swp
